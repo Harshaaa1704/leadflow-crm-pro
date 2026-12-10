@@ -1,0 +1,1 @@
+{"name":"leadflow-crm-pro","private":true,"engines":{"node":">=22"},"scripts":{"dev":"concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"","install:all":"npm install && npm install --prefix server && npm install --prefix client","build":"npm run build --prefix client","test":"npm test --prefix server"},"devDependencies":{"concurrently":"^9.1.2"}}
